@@ -30,7 +30,7 @@
             "authorRole": "PM Community",
             "date": "2025-11-20",
             "readingTime": 7,
-            "url": "#"
+            "url": "/post1"
         },
         {
     "id": 2,
@@ -44,7 +44,21 @@
     "date": "2025-12-19",
     "readingTime": 8,
     "url": "#"
+},
+{
+    "id": 3,
+    "title": "Why Most Technology Decisions Fail (And How Strong Teams Get Them Right)",
+    "excerpt": "Technology failures rarely happen because of bad code. They happen because of bad decisions. This post breaks down where tech decisions go wrong and how experienced teams think differently.",
+    "content": "<p>When a system fails, the root cause is rarely the programming language or framework. More often, it’s a decision made under pressure—without enough context, constraints, or long-term thinking.</p><p>Strong technology teams don’t avoid complexity. They manage it intentionally.</p><br><h2><strong><em>Where Technology Decisions Go Wrong</em></strong></h2><h3><strong>1. Choosing Tools Before Understanding the Problem</strong></h3><p>Teams often start with solutions: a new framework, a faster database, or a trendy architecture.</p><p><strong>Result:</strong> Technology is forced to fit the problem, instead of the problem shaping the technology.</p><br><h3><strong>2. Optimizing Too Early</strong></h3><p>Premature optimization—whether for performance, scale, or cost—adds complexity before it’s needed.</p><p><strong>Result:</strong> Systems become harder to change, debug, and evolve.</p><br><h3><strong>3. Ignoring Operational Reality</strong></h3><p>Designs look great on whiteboards but fail in production.</p><ul style='padding-left: 20px; margin-left: 0;'><li>Monitoring is unclear</li><li>Failures are hard to diagnose</li><li>Recovery is slow</li></ul><br><h3><strong>4. Treating Architecture as a One-Time Decision</strong></h3><p>Technology evolves. Traffic grows. Teams change.</p><p>Static architectures don’t survive dynamic environments.</p><br><h2><strong><em>How Strong Technology Teams Think</em></strong></h2><h3><strong>Start with Constraints</strong></h3><p>Good teams explicitly define constraints:</p><ul style='padding-left: 20px; margin-left: 0;'><li>Expected scale</li><li>Team size and expertise</li><li>Operational maturity</li><li>Budget and time</li></ul><br><h3><strong>Favor Reversible Decisions</strong></h3><p>If a decision is hard to reverse, teams slow down and validate.</p><p>If it’s reversible, they experiment and iterate.</p><br><h3><strong>Design for Change, Not Perfection</strong></h3><p>The goal is not a perfect system. The goal is a system that can evolve safely.</p><br><h2><strong><em>Real-World Example</em></strong></h2><p>A team considers migrating to microservices.</p><p>Instead of asking <em>“Is microservices better?”</em>, strong teams ask:</p><ul style='padding-left: 20px; margin-left: 0;'><li>What problems are we solving right now?</li><li>Which pain points are most expensive?</li><li>What new risks are we introducing?</li><li>Can we incrementally evolve instead?</li></ul><br><h2><strong><em>The Mental Model</em></strong></h2><p>Technology choices are not about being modern.</p><p>They are about:</p><ul style='padding-left: 20px; margin-left: 0;'><li>Reducing future risk</li><li>Preserving flexibility</li><li>Supporting the team that operates the system</li></ul><br><h2><strong><em>The Bottom Line</em></strong></h2><p>Strong technology decisions balance <strong>today’s needs</strong> with <strong>tomorrow’s uncertainty</strong>.</p><p>Tools matter. Architecture matters. But judgment matters more.</p>",
+    "category": "tech",
+    "tags": ["Technology", "Software Architecture", "System Design", "Engineering Decisions", "Scalability"],
+    "author": "Curious Technologist",
+    "authorRole": "Engineering & Systems",
+    "date": "2025-11-28",
+    "readingTime": 8,
+    "url": "#"
 }
+
     ];
 
     // ===================================
